@@ -1,0 +1,49 @@
+name: Refresh profile
+
+on:
+  schedule:
+    - cron: '15 0 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/refresh-profile.yml'
+      - 'scripts/refresh_profile.py'
+      - 'tests/test_refresh_profile.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile-main
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'crafcat7/crafcat7' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out current main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Test profile generator
+        run: python3 -m unittest discover -s tests
+      - name: Refresh public activity
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/refresh_profile.py
+      - name: Commit only when the README changed
+        shell: bash
+        run: |
+          git diff --check
+          git add -- README.md
+          if git diff --cached --quiet; then
+            echo 'No public activity changes.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public activity'
+          git push origin HEAD:refs/heads/main
