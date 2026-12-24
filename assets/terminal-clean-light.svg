@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 0 960 230" role="img" aria-labelledby="title desc">
+  <title id="title">crafcat7@workbench</title>
+  <desc id="desc">Minimal terminal profile. Systems developer, open source, local inference and Vulkan compute.</desc>
+  <rect x="1" y="1" width="958" height="228" rx="13" fill="#f5f0e2" stroke="#bfc6b5" stroke-width="2"/>
+  <path d="M14 1H946Q959 1 959 14V34H1V14Q1 1 14 1Z" fill="#e9e3d4"/>
+  <path d="M1 34H959" stroke="#bfc6b5"/>
+  <circle cx="19" cy="17" r="5" fill="#d7756d"/>
+  <circle cx="35" cy="17" r="5" fill="#d4aa56"/>
+  <circle cx="51" cy="17" r="5" fill="#6bac78"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="480" y="21" font-size="12" text-anchor="middle" fill="#526f62">zsh — crafcat7@workbench: ~</text>
+    <text x="32" y="65" font-size="15" font-weight="600" fill="#327d4d">crafcat7@workbench<tspan fill="#526f62">:~</tspan><tspan fill="#94601d">$</tspan><tspan fill="#233b32"> whoami</tspan></text>
+    <text x="29" y="120" font-size="54" font-weight="700" letter-spacing="-2" fill="#233b32">crafcat7<tspan fill="#327d4d">_</tspan></text>
+    <text x="33" y="146" font-size="15" fill="#526f62">Systems developer · Open source · Local inference</text>
+    <path d="M514 54V162" stroke="#bfc6b5"/>
+    <text x="540" y="80" font-size="14" fill="#94601d">focus</text>
+    <text x="623" y="80" font-size="14" fill="#233b32">MoE inference / Vulkan compute</text>
+    <text x="540" y="112" font-size="14" fill="#94601d">stack</text>
+    <text x="623" y="112" font-size="14" fill="#233b32">C/C++ · Rust · Swift · Python · Lua</text>
+    <text x="540" y="144" font-size="14" fill="#94601d">systems</text>
+    <text x="623" y="144" font-size="14" fill="#233b32">Memory · Caching · Scheduling</text>
+    <text x="33" y="176" font-size="16" font-weight="600" fill="#327d4d">$</text>
+    <rect x="51" y="163" width="9" height="16" rx="1" fill="#327d4d"/>
+    <path d="M20 195H940" stroke="#bfc6b5"/>
+    <text x="32" y="216" font-size="11" letter-spacing="1" fill="#526f62">STAY HUNGRY. STAY FOOLISH.</text>
+    <text x="928" y="216" font-size="11" text-anchor="end" letter-spacing="1" fill="#327d4d">~/WORKBENCH</text>
+  </g>
+</svg>

@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-chibi-dark.svg">
-  <img src="assets/terminal-chibi-light.svg" alt="crafcat7's retro terminal profile: a chibi cat-eared pixel character, systems development, local inference and Vulkan compute" width="960">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-clean-dark.svg">
+  <img src="assets/terminal-clean-light.svg" alt="crafcat7's minimal terminal profile: systems development, local inference and Vulkan compute" width="960">
 </picture>
 
 I build across the stack, with a particular interest in what happens close to the hardware. Lately, I'm working on local inference: where the weights live, when they move, and how to keep the CPU and GPU busy without wasting memory.
